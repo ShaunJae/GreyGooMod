@@ -1,13 +1,3 @@
 {
-  "itemGroup.greygoo": "Example Mod Tab",
-  "block.greygoo.example_block": "Example Block",
-  "item.greygoo.example_item": "Example Item",
-
-  "greygoo.configuration.title": "Grey Goo Configs",
-  "greygoo.configuration.section.greygoo.common.toml": "Grey Goo Configs",
-  "greygoo.configuration.section.greygoo.common.toml.title": "Grey Goo Configs",
-  "greygoo.configuration.items": "Item List",
-  "greygoo.configuration.logDirtBlock": "Log Dirt Block",
-  "greygoo.configuration.magicNumberIntroduction": "Magic Number Text",
-  "greygoo.configuration.magicNumber": "Magic Number"
+  "block.greygoo.purple_goo": "Purple Goo"
 }

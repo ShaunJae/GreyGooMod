@@ -1,4 +1,4 @@
-package com.example.examplemod;
+package net.durtle02.greygoo;
 
 import java.util.List;
 import java.util.Set;

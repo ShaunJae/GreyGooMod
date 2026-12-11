@@ -1,4 +1,4 @@
-package com.example.examplemod;
+package net.durtle02.greygoo;
 
 import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;
